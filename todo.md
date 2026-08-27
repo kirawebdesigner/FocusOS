@@ -17,3 +17,6 @@
 - [x] Add deterministic tests for timer math and local data model helpers
 - [x] Validate mobile UI at portrait dimensions and resolve runtime/type errors
 - [ ] Save final checkpoint for delivery
+
+- [ ] Push the completed Focus OS checkpoint to https://github.com/kirawebdesigner/FocusOS
+- [ ] Create a GitHub release for the pushed Focus OS version
